@@ -9,8 +9,8 @@ jobs:
   run-script:
     runs-on: ubuntu-latest
     env:
-      SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
-      SHOPIFY_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
+      SHOP: ${{ secrets.SHOPIFY_STORE }}
+      TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
     steps:
       - name: Checkout repo
         uses: actions/checkout@v3
